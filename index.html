@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getting to Know Me: My Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <h1>Getting to Know Me: My Personal Website</h1>
+</div>
+
+<div class="row">
+  <div class="firstcolumn">
+    <div class="card">
+    <hr>
+      <h2>Who am I?</h2>
+      <hr>
+      <div class="container">
+        <div class="profileimage1">
+            <img src="PFP.png" alt="PFP">
+        </div>
+        <div class="content">
+            <h1><u>Ruben James L. Roque</u></h1>
+            <ul>
+                <li>19 years old</li>
+                <li>IETI Calamba College Student in Cybersecurity</li>
+            </ul>
+            <p>
+                I am a Cybersecurity student in IETI Calamba and my hobbies are digital drawing, gaming and chess.
+            </p>
+        </div>
+      </div>
+      <h1>My Socials</h1>
+        <div class="topnav">
+        <a href="https://www.facebook.com/share/1GxaQHdtZK/">Facebook</a>
+        <a href="https://www.tiktok.com/@benstelleforever?lang=en">Tiktok</a>
+        </div>
+    </div>
+
+    <div class="card">
+      <hr>
+      <div class="container">
+        <div class="profileimage1">
+            <img src="partner.png" alt="PFP">
+        </div>
+        <div class="content">
+            <h1><u>My Partner</u></h1>
+            <h1>Kirstelle Ish Templado</h1>
+            <p>Been in a relationship since September 24, 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+
+  <div class="rightcolumn">
+    <div class="card">
+    <hr>
+      <h1>My Family</h1>
+      <hr>
+      <div class="slideshow" data-slideshow="family">
+        <div class="slide fade">
+          <img src="father.png" width="auto" height="150px" class="slideshowimg">
+          <h2>Father</h2>
+          <p>Ruben Roque Jr.</p>
+        </div>
+        <div class="slide fade">
+          <img src="mother.png" width="auto" height="150px" class="slideshowimg">
+          <h2>Mother</h2>
+          <p>Jaymee Marie Roque</p>
+        </div>
+        <div class="slide fade">
+          <img src="mbro.png" width="auto" height="150px" class="slideshowimg">
+          <h2>Middle Sibling</h2>
+          <p>Ruben Roque III</p>
+        </div>
+        <div class="slide fade">
+          <img src="ybro.png" width="auto" height="150px" class="slideshowimg">
+          <h2>Youngest Sibling</h2>
+          <p>Ruben Yohan Roque</p>
+        </div>
+        <a class="prev" onclick="changeSlide('family', -1)">&#10094;</a>
+        <a class="next" onclick="changeSlide('family', 1)">&#10095;</a>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <h1>My Friends</h1>
+      <hr>
+      <div class="slideshow" data-slideshow="friends">
+        <div class="slide fade">
+          <img src="pisi.jfif" width="auto" height="150px" class="slideshowimg">
+          <p>Jonell Kristoff Pisigan</p>
+        </div>
+        <div class="slide fade">
+          <img src="ALZ.png" width="auto" height="150px" class="slideshowimg">
+          <p>Luis Alzona</p>
+        </div>
+        <div class="slide fade">
+          <img src="ser.jpg" width="auto" height="150px" class="slideshowimg">
+          <p>John Klent Serencio</p>
+        </div>
+        <div class="slide fade">
+          <img src="mir.jpg" width="auto" height="150px" class="slideshowimg">
+          <p>John Mark Miranda</p>
+        </div>
+        <div class="slide fade">
+          <img src="hez.jpg" width="auto" height="150px" class="slideshowimg">
+          <p>Hezekiah David</p>
+        </div>
+        <div class="slide fade">
+          <img src="ric.png" width="auto" height="150px" class="slideshowimg">
+          <p>Richardson Garcia</p>
+        </div>
+        <div class="slide fade">
+          <img src="Delos.png" width="auto" height="150px" class="slideshowimg">
+          <p>Kyle Andrei Delos Santos</p>
+        </div>
+        <a class="prev" onclick="changeSlide('friends', -1)">&#10094;</a>
+        <a class="next" onclick="changeSlide('friends', 1)">&#10095;</a>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+<div class="card">
+        <hr>
+        <h1><u>My Hobbies</u></h1>
+        <div class="slideshow" data-slideshow="hobbies">
+          <div class="slide fade">
+            <h1>Digital Drawing</h1>
+            <video width="500" height="auto" controls>
+                <source src="digitaldrawing.mp4">
+            </video>
+          </div>
+          <div class="slide fade">
+            <h1>Gaming</h1>
+            <video width="500" height="auto" controls>
+                <source src="gaming.mp4">
+            </video>
+          </div>
+          <div class="slide fade">
+            <h1>Chess</h1>
+            <video width="500" height="auto" controls>
+                <source src="chess.mp4">
+            </video>
+          </div>
+          <a class="prev" onclick="changeSlide('hobbies', -1)">&#10094;</a>
+          <a class="next" onclick="changeSlide('hobbies', 1)">&#10095;</a>
+        </div>
+    </div>
+
+        <div class="card">
+      <hr>
+      <h1>My Ambitions</h1>
+      <p>My ambition is to pursue a career in the field of technology, particularly as an IT in a banking institution or as an independent indie game developer. I aspire to work in a banking agency where I can develop and maintain secure, reliable and efficient systems that help manage financial transactions and protect important information. On the other hand, I also dream to be an indie game developer, where i can project my artistic, creativity, and programming skills to create an original story and game, develop my ideas to life. I hope to gain the necessary knowledge and experience to achieve either of these ambitions.</p>
+    </div>
+
+    <div class="card">
+      <hr>
+      <h1>What I have learned</h1>
+      <p>I have learned the importance of helping my classmates understand HTML by sharing the knowledge and skills I have gained about the subject. Whenever they encounter difficulties or have questions about HTML, I do my best to guide them, explain the concepts clearly, and share what I have learned. Through this experience, I am not only helping my classmates improve their understanding and develop their skills in HTML, but I am also strengthening my own knowledge. It has taught me that learning becomes more meaningful when knowledge is shared with others, and that helping one another creates a positive and supportive learning environment.</p>
+    </div>
+
+<div class="footer">
+    <hr>
+  <h2>Contacts:</h2>
+            <div class="contact">
+                <p><b>Email:</b> roquerubenjamesl@gmail.com</p>
+                <p><b>Mobile Phone No.:</b> (63+) 0981-557-0807</p>
+            </div>
+</div>
+
+<div id="popupOverlay" class="popup-overlay">
+  <div class="popup">
+    <span id="popupClose" class="popup-close">&times;</span>
+    <img id="modalImage" src="" alt="Modal image">
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
